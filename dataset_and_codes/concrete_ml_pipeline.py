@@ -1,8 +1,7 @@
 """
 ================================================================================
-ST5227 Applied Statistical Learning
 Project: Concrete Compressive Strength  (UCI ML Repository, id=165)
-Author: He Rui
+Author: Ricki H.
 ================================================================================
 Pipeline stages
   1. Data loading & column renaming
@@ -67,7 +66,7 @@ plt.rcParams.update({
 
 # ── Output path ───────────────────────────────────────────────────────────────
 import pathlib
-OUT = pathlib.Path("C:/Users/admin/Documents/bullshit/ST5227/Project-Apr 18 2359/tables_and_figures")   # change to preferred directory
+OUT = pathlib.Path(".../tables_and_figures")   # change to preferred directory
 OUT.mkdir(parents=True, exist_ok=True)
 
 def savefig(name, fig):
@@ -553,7 +552,7 @@ if __name__ == "__main__":
     # ── 1. Load data ─────────────────────────────────────────────────────────
     # For the actual UCI dataset, download the .xls from:
     #   https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength
-    DATA_PATH = "C:/Users/admin/Documents/bullshit/ST5227/Project-Apr 18 2359/dataset_and_codes/Concrete_Data.xls"  # change to preferred directory        
+    DATA_PATH = ".../dataset_and_codes/Concrete_Data.xls"  # change to preferred directory        
     df = load_data(DATA_PATH)
     print(f"Loaded dataset: {df.shape[0]} rows × {df.shape[1]} columns")
 
